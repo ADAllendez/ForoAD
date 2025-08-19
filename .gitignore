@@ -1,0 +1,10 @@
+# Backend
+ForoAD/target/
+ForoAD/.idea/
+
+# Frontend
+FrontForoAD/node_modules/
+FrontForoAD/.vscode/
+
+# General
+*.log
